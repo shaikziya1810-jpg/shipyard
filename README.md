@@ -58,6 +58,8 @@ GitHub Actions workflow: `.github/workflows/deploy.yml`
 
 ## Lighthouse Results
 
-Mobile homepage Performance score: **95/100**.
+Mobile Performance score: **91/100** on the locally served production
+static export, tested on December 23, 2026.
 
-Screenshot: [View Lighthouse report](./shipyard-lighthouse-mobile.png)
+The live GitHub Pages version will be measured after deployment.
+This local score is not a live-site result.
