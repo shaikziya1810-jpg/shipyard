@@ -49,7 +49,7 @@ export default async function ProductPage({
       <article className="detail">
         <div className="detail-art" style={{ background: product.accent }}>
           <Image
-            src={product.image}
+            src={`/shipyard${product.image}`}
             alt={product.name}
             width={600}
             height={450}
