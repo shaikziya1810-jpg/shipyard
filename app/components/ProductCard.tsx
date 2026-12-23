@@ -8,7 +8,7 @@ export default function ProductCard({ product }: { product: Product }) {
     <Link href={`/products/${product.id}`} className="card">
       <div className="card-art" style={{ background: product.accent }}>
         <Image
-          src={product.image}
+          src={`/shipyard${product.image}`}
           alt={product.name}
           width={400}
           height={300}
