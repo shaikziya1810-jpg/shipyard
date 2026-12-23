@@ -1,6 +1,15 @@
-// app/page.tsx
+import type { Metadata } from "next";
+import dynamic from "next/dynamic";
 import ProductCard from "./components/ProductCard";
 import { products } from "./data/products";
+
+const Reviews = dynamic(() => import("./components/Reviews"));
+
+export const metadata: Metadata = {
+  title: "ShipYard | Shop Sneakers, Audio & Gadgets",
+  description:
+    "Discover quality sneakers, audio products, wearables, and gadgets at ShipYard.",
+};
 
 export default function HomePage() {
   return (
@@ -16,13 +25,14 @@ export default function HomePage() {
           <span className="section-count">{products.length} items</span>
         </div>
 
-        {/* One card per product, straight from the data. */}
         <div className="grid">
           {products.map((product) => (
             <ProductCard key={product.id} product={product} />
           ))}
         </div>
       </section>
+
+      <Reviews />
     </main>
   );
 }
