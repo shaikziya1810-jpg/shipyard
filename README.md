@@ -1,26 +1,43 @@
 # ShipYard
 
-A responsive product catalog built with Next.js 16 and TypeScript.
+ShipYard is a responsive product catalog built with Next.js and TypeScript. Explore products across sneakers, audio, wearables, and gadgets.
 
 ## Live Website
 
 https://shaikziya1810-jpg.github.io/shipyard/
 
+## GitHub Repository
+
+https://github.com/shaikziya1810-jpg/shipyard
+
+## Technologies
+
+- Next.js 16
+- React 19
+- TypeScript
+- CSS
+- Next.js Image
+- next/font
+
 ## Features
 
-- Product catalog with product cards
+- Responsive product catalog
+- Product categories
 - Individual product detail pages
-- Responsive design
-- Optimized images using next/image
-- Custom loading, error, and not-found states
-- Static export for GitHub Pages
+- Optimized product images
+- Loading, error, and not-found states
+- Static site export
+- GitHub Pages deployment with GitHub Actions
 
-## Lighthouse Performance
+## Performance Optimizations
 
-- Homepage (Mobile): 92
-- Wave Runner product page (Mobile): 92
+- Optimized product image files using Pillow.
+- Used Next.js Image with width, height, and responsive sizes.
+- Used image preload on the product detail image.
+- Used next/font.
+- Used dynamic imports for the Reviews component.
 
-## Run Locally
+## Local Development
 
 Install dependencies:
 
@@ -30,18 +47,14 @@ Start the development server:
 
 npm run dev
 
-Open http://localhost:3000 in your browser.
-
-## Production Build
+Build the project:
 
 npm run build
 
-The static website is generated in the out folder.
+## Deployment
 
-## Technologies
+GitHub Actions workflow: `.github/workflows/deploy.yml`
 
-- Next.js 16
-- React
-- TypeScript
-- CSS
-- GitHub Pages
+## Lighthouse Results
+
+Add the latest verified Mobile Lighthouse scores after testing the deployed website.
