@@ -13,6 +13,7 @@ export default function ProductCard({ product }: { product: Product }) {
             width={400}
             height={300}
             sizes="(max-width: 768px) 100vw, 33vw"
+            preload={product.id === "wave-runner"}
             style={{ width: "100%", height: "100%", objectFit: "cover" }}
           />
         ) : (
