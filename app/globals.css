@@ -26,7 +26,7 @@ body {
   flex-direction: column;
   color: var(--foreground);
   background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-dm-sans), sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -86,7 +86,7 @@ a {
 }
 
 .detail-info h1 {
-  font-family: "Space Grotesk", sans-serif;
+  font-family: var(--font-space-grotesk), sans-serif;
   font-size: 48px;
   margin: 10px 0;
 }
@@ -117,5 +117,29 @@ a {
 
   .detail-info h1 {
     font-size: 36px;
+  }
+}
+/* Product image styling */
+.detail-art {
+  width: 100%;
+  min-height: 400px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.detail-art img {
+  display: block;
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+@media (max-width: 700px) {
+  .detail-art {
+    min-height: 280px;
+  }
+
+  .detail-art img {
+    height: 280px;
   }
 }
