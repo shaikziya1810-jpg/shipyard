@@ -55,6 +55,9 @@ npm run build
 
 GitHub Actions workflow: `.github/workflows/deploy.yml`
 
+
 ## Lighthouse Results
 
-Add the latest verified Mobile Lighthouse scores after testing the deployed website.
+Mobile homepage Performance score: **95/100**.
+
+Screenshot: [View Lighthouse report](./shipyard-lighthouse-mobile.png)
