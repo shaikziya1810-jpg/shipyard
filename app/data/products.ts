@@ -22,7 +22,7 @@ export const products: Product[] = [
     price: 129,
     category: "Sneakers",
     emoji: "👟",
-    image: "/products/wave-runner.jpg",
+    image: "/products/wave-runner-optimized.jpg",   
     accent: "#6c8cff",
     description:
       "A lightweight daily trainer with a springy foam midsole and a breathable knit upper.",
@@ -35,7 +35,7 @@ export const products: Product[] = [
     price: 89,
     category: "Audio",
     emoji: "🎧",
-    image: "/products/pulse-buds.jpg",
+    image: "/products/pulse-buds-optimized.jpg",
     accent: "#a06cff",
     description:
       "Compact earbuds with active noise cancellation and an eight-hour battery.",
