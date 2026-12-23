@@ -48,19 +48,25 @@ export default async function ProductPage({
 
       <article className="detail">
         <div className="detail-art" style={{ background: product.accent }}>
-          <Image
-            src={`/shipyard${product.image}`}
-            alt={product.name}
-            width={600}
-            height={450}
-            sizes="(max-width: 768px) 100vw, 50vw"
-            preload
-            style={{
-              width: "100%",
-              height: "100%",
-              objectFit: "cover",
-            }}
-          />
+          {product.image ? (
+            <Image
+              src={`/shipyard${product.image}`}
+              alt={product.name}
+              width={600}
+              height={450}
+              sizes="(max-width: 768px) 100vw, 50vw"
+              preload
+              style={{
+                width: "100%",
+                height: "100%",
+                objectFit: "cover",
+              }}
+            />
+          ) : (
+            <span className="detail-emoji" aria-hidden="true">
+              {product.emoji}
+            </span>
+          )}
         </div>
 
         <div className="detail-body">
@@ -70,12 +76,16 @@ export default async function ProductPage({
           <span className="detail-price">${product.price}</span>
           <p className="detail-desc">{product.description}</p>
 
-          <h2 className="detail-specs-title">Specs</h2>
+          <h2 className="detail-specs-title">Specifications</h2>
           <ul className="detail-specs">
             {product.specs.map((spec) => (
               <li key={spec}>{spec}</li>
             ))}
           </ul>
+
+          <Link href="/" className="catalog-link">
+            Explore more products
+          </Link>
         </div>
       </article>
     </main>
